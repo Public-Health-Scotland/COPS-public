@@ -20,4 +20,4 @@ This affected the following variables in the fetus-level and pregnancy-level coh
 
 `q_preexisting_diabetes`, `q_covid_diag_any_excluding_diabetes` and `cv_clinical_vulnerability_category` were not affected. No other variables or records changed.
 
-The code in this repository has been corrected. Researchers who used any of the affected variables should contact eDRIS about the corrected data.
+The code in this repository has been corrected. `COPS code/Data fixes/2026-11 diabetes fix/rebuild_cohort_with_diabetes_fix.R` shows how the corrected files were produced from the 2022 run and checks that only the variables above changed. Researchers who used any of the affected variables should contact eDRIS about the corrected data.
